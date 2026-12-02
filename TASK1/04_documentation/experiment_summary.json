@@ -1,0 +1,17 @@
+{
+  "experiment": "Task 1 - Egg segmentation using SAM 2.1",
+  "source_results": "task1_sam/recovery_v1",
+  "total_images_in_summary": 110,
+  "status_counts": {
+    "completed": 110
+  },
+  "total_sam_proposals": 4038,
+  "total_filtered_candidates": 242,
+  "average_inference_seconds": 52.64072383967313,
+  "median_inference_seconds": 52.541348457336426,
+  "total_inference_seconds": 5790.479622364044,
+  "partition_counts": {
+    "development": 88,
+    "evaluation": 22
+  }
+}

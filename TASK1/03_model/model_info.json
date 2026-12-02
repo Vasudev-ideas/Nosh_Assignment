@@ -1,0 +1,22 @@
+{
+  "model": "Segment Anything Model 2.1",
+  "variant": "Hiera Large",
+  "checkpoint_filename": "sam2.1_hiera_large.pt",
+  "checkpoint_sha256": "2647878d5dfa5098f2f8649825738a9345572bae2d4350a2468587ece47dd318",
+  "checkpoint_size_bytes": 898083611,
+  "configuration": "sam2.1_hiera_l.yaml",
+  "usage": "Pretrained model used for automatic mask generation",
+  "fine_tuned_on_project_dataset": false,
+  "device_recorded_for_original_run": "NVIDIA Tesla T4",
+  "input_image_size": "640 x 640",
+  "sam_image_size_in_model_configuration": 1024,
+  "automatic_mask_generator_settings": {
+    "points_per_side": 48,
+    "points_per_batch": 16,
+    "pred_iou_thresh": 0.65,
+    "stability_score_thresh": 0.9,
+    "crop_n_layers": 2,
+    "crop_n_points_downscale_factor": 2,
+    "min_mask_region_area": 100
+  }
+}

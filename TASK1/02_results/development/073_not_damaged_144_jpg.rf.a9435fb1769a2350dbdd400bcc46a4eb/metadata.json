@@ -1,0 +1,62 @@
+{
+    "partition": "development",
+    "filename": "073_not_damaged_144_jpg.rf.a9435fb1769a2350dbdd400bcc46a4eb.jpg",
+    "image_id": "073_not_damaged_144_jpg.rf.a9435fb1769a2350dbdd400bcc46a4eb",
+    "status": "completed",
+    "error": null,
+    "image_width": 640,
+    "image_height": 640,
+    "sam_proposals": 17,
+    "filtered_candidates": 3,
+    "inference_seconds": 53.12526321411133,
+    "candidates": [
+        {
+            "instance_id": 1,
+            "area": 49859,
+            "bbox": [
+                341,
+                97,
+                292,
+                217
+            ],
+            "aspect_ratio": 1.3456221198156681,
+            "fill_ratio": 0.7868663594470046,
+            "brightness": 170.6126877795383,
+            "predicted_iou": 0.9939858913421631,
+            "stability": 0.9804147481918335,
+            "selection_score": 0.9266432746017881
+        },
+        {
+            "instance_id": 2,
+            "area": 69885,
+            "bbox": [
+                33,
+                115,
+                317,
+                279
+            ],
+            "aspect_ratio": 1.136200716845878,
+            "fill_ratio": 0.790169939961331,
+            "brightness": 167.65753738284323,
+            "predicted_iou": 0.9925050735473633,
+            "stability": 0.9748422503471375,
+            "selection_score": 0.9236966640530088
+        },
+        {
+            "instance_id": 3,
+            "area": 26579,
+            "bbox": [
+                145,
+                1,
+                256,
+                174
+            ],
+            "aspect_ratio": 1.471264367816092,
+            "fill_ratio": 0.5966909123563219,
+            "brightness": 197.06068700854058,
+            "predicted_iou": 0.9870114326477051,
+            "stability": 0.9711581468582153,
+            "selection_score": 0.8950632391371477
+        }
+    ]
+}

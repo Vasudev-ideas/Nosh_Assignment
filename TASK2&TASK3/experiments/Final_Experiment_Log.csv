@@ -1,0 +1,8 @@
+Experiment,Group,Change,Images,Mean_Coverage,Std_Coverage,Decision
+E4 Original,Baseline,LAB chroma + local texture + lightness thresholding,22 evaluation images,0.2963,0.0512,Selected as primary method
+E4.2 Median,Filtering comparison,Median filtering,12-image comparison,0.304541,0.047699,No clear improvement over baseline
+E4.2 Opening,Filtering comparison,Morphological opening,12-image comparison,0.297331,0.048562,No clear improvement over baseline
+E4.3-A,Threshold sensitivity,Chroma percentile 35,Development and evaluation,0.2567,0.0604,Retained for comparison
+E4.3-B,Threshold sensitivity,Chroma percentile 55,Parameter comparison subset,0.3645,0.0491,Not selected
+E4.3-C,Threshold sensitivity,Texture percentile 75,Parameter comparison subset,0.3542,0.0504,Not selected
+E4.3-D,Threshold sensitivity,Lightness percentile 10,Parameter comparison subset,0.3279,0.0477,Not selected

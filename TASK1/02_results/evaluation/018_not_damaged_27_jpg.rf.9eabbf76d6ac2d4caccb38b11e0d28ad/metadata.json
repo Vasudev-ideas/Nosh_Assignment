@@ -1,0 +1,78 @@
+{
+    "partition": "evaluation",
+    "filename": "018_not_damaged_27_jpg.rf.9eabbf76d6ac2d4caccb38b11e0d28ad.jpg",
+    "image_id": "018_not_damaged_27_jpg.rf.9eabbf76d6ac2d4caccb38b11e0d28ad",
+    "status": "completed",
+    "error": null,
+    "image_width": 640,
+    "image_height": 640,
+    "sam_proposals": 69,
+    "filtered_candidates": 4,
+    "inference_seconds": 51.45143985748291,
+    "candidates": [
+        {
+            "instance_id": 1,
+            "area": 58809,
+            "bbox": [
+                229,
+                213,
+                305,
+                251
+            ],
+            "aspect_ratio": 1.2151394422310757,
+            "fill_ratio": 0.7681928025602508,
+            "brightness": 161.83948035164687,
+            "predicted_iou": 0.9890234470367432,
+            "stability": 0.9639979600906372,
+            "selection_score": 0.9120107275137781
+        },
+        {
+            "instance_id": 2,
+            "area": 3803,
+            "bbox": [
+                62,
+                502,
+                71,
+                67
+            ],
+            "aspect_ratio": 1.0597014925373134,
+            "fill_ratio": 0.7994534370401514,
+            "brightness": 147.92085195897974,
+            "predicted_iou": 0.8724423050880432,
+            "stability": 0.9152414202690125,
+            "selection_score": 0.8506767864143966
+        },
+        {
+            "instance_id": 3,
+            "area": 7548,
+            "bbox": [
+                506,
+                428,
+                134,
+                79
+            ],
+            "aspect_ratio": 1.6962025316455696,
+            "fill_ratio": 0.7130171925184206,
+            "brightness": 105.45137784843668,
+            "predicted_iou": 0.9517083764076233,
+            "stability": 0.9287612438201904,
+            "selection_score": 0.8498476066893526
+        },
+        {
+            "instance_id": 4,
+            "area": 5269,
+            "bbox": [
+                0,
+                568,
+                92,
+                72
+            ],
+            "aspect_ratio": 1.2777777777777777,
+            "fill_ratio": 0.7954408212560387,
+            "brightness": 168.72404630859745,
+            "predicted_iou": 0.7604890465736389,
+            "stability": 0.921187698841095,
+            "selection_score": 0.8163328408550816
+        }
+    ]
+}

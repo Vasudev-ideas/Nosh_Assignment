@@ -1,0 +1,126 @@
+{
+    "partition": "evaluation",
+    "filename": "013_not_damaged_42_jpg.rf.6626de5325fbf9ad4fec739b2a4e29f3.jpg",
+    "image_id": "013_not_damaged_42_jpg.rf.6626de5325fbf9ad4fec739b2a4e29f3",
+    "status": "completed",
+    "error": null,
+    "image_width": 640,
+    "image_height": 640,
+    "sam_proposals": 14,
+    "filtered_candidates": 7,
+    "inference_seconds": 51.80859422683716,
+    "candidates": [
+        {
+            "instance_id": 1,
+            "area": 9960,
+            "bbox": [
+                0,
+                220,
+                116,
+                111
+            ],
+            "aspect_ratio": 1.045045045045045,
+            "fill_ratio": 0.7735321528424977,
+            "brightness": 189.10642570281124,
+            "predicted_iou": 0.9738801121711731,
+            "stability": 0.9463968276977539,
+            "selection_score": 0.9141349899748455
+        },
+        {
+            "instance_id": 2,
+            "area": 22502,
+            "bbox": [
+                0,
+                350,
+                170,
+                172
+            ],
+            "aspect_ratio": 0.9883720930232558,
+            "fill_ratio": 0.7695622435020519,
+            "brightness": 182.95138209936894,
+            "predicted_iou": 0.9634582996368408,
+            "stability": 0.9252635836601257,
+            "selection_score": 0.9000345627892613
+        },
+        {
+            "instance_id": 3,
+            "area": 5493,
+            "bbox": [
+                0,
+                113,
+                79,
+                93
+            ],
+            "aspect_ratio": 0.8494623655913979,
+            "fill_ratio": 0.7476521028991425,
+            "brightness": 182.72219188057528,
+            "predicted_iou": 0.9515040516853333,
+            "stability": 0.9228070378303528,
+            "selection_score": 0.8900296943669654
+        },
+        {
+            "instance_id": 4,
+            "area": 19313,
+            "bbox": [
+                127,
+                23,
+                221,
+                134
+            ],
+            "aspect_ratio": 1.6492537313432836,
+            "fill_ratio": 0.6521577632200986,
+            "brightness": 181.07720188474084,
+            "predicted_iou": 0.981257438659668,
+            "stability": 0.9420217275619507,
+            "selection_score": 0.8878488654149908
+        },
+        {
+            "instance_id": 5,
+            "area": 20513,
+            "bbox": [
+                289,
+                266,
+                217,
+                153
+            ],
+            "aspect_ratio": 1.4183006535947713,
+            "fill_ratio": 0.6178428360591548,
+            "brightness": 178.80119923950664,
+            "predicted_iou": 0.9655876159667969,
+            "stability": 0.9624462723731995,
+            "selection_score": 0.8798107676921034
+        },
+        {
+            "instance_id": 6,
+            "area": 38313,
+            "bbox": [
+                361,
+                434,
+                279,
+                206
+            ],
+            "aspect_ratio": 1.354368932038835,
+            "fill_ratio": 0.6666144691512684,
+            "brightness": 167.83332028293268,
+            "predicted_iou": 0.9318199753761292,
+            "stability": 0.9116184711456299,
+            "selection_score": 0.8558242981802728
+        },
+        {
+            "instance_id": 7,
+            "area": 11491,
+            "bbox": [
+                197,
+                153,
+                196,
+                104
+            ],
+            "aspect_ratio": 1.8846153846153846,
+            "fill_ratio": 0.5637264521193093,
+            "brightness": 179.54103211208772,
+            "predicted_iou": 0.9571839570999146,
+            "stability": 0.9002981185913086,
+            "selection_score": 0.8473178688921693
+        }
+    ]
+}

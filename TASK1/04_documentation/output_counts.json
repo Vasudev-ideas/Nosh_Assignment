@@ -1,0 +1,23 @@
+{
+  "development": {
+    "image_folders": 88,
+    "overlays": 88,
+    "combined_masks": 88,
+    "metadata_files": 88,
+    "instance_masks": 192
+  },
+  "evaluation": {
+    "image_folders": 22,
+    "overlays": 22,
+    "combined_masks": 22,
+    "metadata_files": 22,
+    "instance_masks": 50
+  },
+  "total": {
+    "image_folders": 110,
+    "overlays": 110,
+    "combined_masks": 110,
+    "metadata_files": 110,
+    "instance_masks": 242
+  }
+}

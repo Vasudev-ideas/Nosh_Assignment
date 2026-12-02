@@ -1,0 +1,30 @@
+{
+    "partition": "development",
+    "filename": "068_not_damaged_95_jpg.rf.0806f2b78a5bc571cd36453998060b58.jpg",
+    "image_id": "068_not_damaged_95_jpg.rf.0806f2b78a5bc571cd36453998060b58",
+    "status": "completed",
+    "error": null,
+    "image_width": 640,
+    "image_height": 640,
+    "sam_proposals": 38,
+    "filtered_candidates": 1,
+    "inference_seconds": 52.08861827850342,
+    "candidates": [
+        {
+            "instance_id": 1,
+            "area": 45762,
+            "bbox": [
+                169,
+                43,
+                272,
+                214
+            ],
+            "aspect_ratio": 1.2710280373831775,
+            "fill_ratio": 0.7861805937328202,
+            "brightness": 186.9060355753682,
+            "predicted_iou": 0.9947092533111572,
+            "stability": 0.9854641556739807,
+            "selection_score": 0.9357163556711159
+        }
+    ]
+}

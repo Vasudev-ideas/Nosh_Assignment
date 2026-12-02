@@ -1,0 +1,11 @@
+
+Task 1 packaging environment
+Created: 2026-12-02T07:26:09.622802
+
+Python version: 3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]
+Platform: Linux-6.6.159+-x86_64-with-glibc2.39
+
+Note:
+This describes the environment used to prepare the release.
+It is not a verified record of every package version used
+during the original segmentation run.

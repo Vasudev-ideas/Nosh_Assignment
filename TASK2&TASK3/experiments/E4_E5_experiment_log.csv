@@ -1,0 +1,9 @@
+image,split,E4_foreground_ratio,E5_foreground_ratio
+not_damaged_120_jpg.rf.dfe91ad8ce891c84e495a8d59bbe01f5.jpg,valid,0.2609,0.3347
+not_damaged_118_jpg.rf.3e17ba84bcb3b57ebbf743b145c5ae27.jpg,train,0.1996,0.5035
+not_damaged_105_jpg.rf.6b94b57d4e4cb521abbec55bb95c2a76.jpg,train,0.2898,0.3651
+not_damaged_40_jpg.rf.71ddd6e202abb9dd3dd4721b6d408cba.jpg,valid,0.2603,0.3904
+not_damaged_155_jpg.rf.a65395f65d93bcd6cbf6bdab6d94e551.jpg,train,0.4329,0.5506
+not_damaged_146_jpg.rf.a7df655e36c3a2faab1c3f248081504d.jpg,train,0.4129,0.6351
+not_damaged_141_jpg.rf.67be7a06282cf025b53162b5a9df15ff.jpg,train,0.2768,0.4175
+not_damaged_124_jpg.rf.931f62b8d40a093039633b898e0e9114.jpg,train,0.2527,0.5593

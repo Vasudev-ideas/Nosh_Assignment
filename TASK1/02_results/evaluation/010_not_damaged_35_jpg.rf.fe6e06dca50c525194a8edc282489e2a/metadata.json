@@ -1,0 +1,13 @@
+{
+    "partition": "evaluation",
+    "filename": "010_not_damaged_35_jpg.rf.fe6e06dca50c525194a8edc282489e2a.jpg",
+    "image_id": "010_not_damaged_35_jpg.rf.fe6e06dca50c525194a8edc282489e2a",
+    "status": "completed",
+    "error": null,
+    "image_width": 640,
+    "image_height": 640,
+    "sam_proposals": 7,
+    "filtered_candidates": 0,
+    "inference_seconds": 53.152225971221924,
+    "candidates": []
+}

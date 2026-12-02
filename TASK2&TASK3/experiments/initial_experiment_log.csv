@@ -1,0 +1,25 @@
+image,split,method,foreground_pixels,foreground_ratio
+not_damaged_120_jpg.rf.dfe91ad8ce891c84e495a8d59bbe01f5.jpg,valid,E1 Otsu,110199,0.269
+not_damaged_120_jpg.rf.dfe91ad8ce891c84e495a8d59bbe01f5.jpg,valid,E2 Adaptive,67570,0.165
+not_damaged_120_jpg.rf.dfe91ad8ce891c84e495a8d59bbe01f5.jpg,valid,E3 GrabCut,242894,0.593
+not_damaged_118_jpg.rf.3e17ba84bcb3b57ebbf743b145c5ae27.jpg,train,E1 Otsu,211361,0.516
+not_damaged_118_jpg.rf.3e17ba84bcb3b57ebbf743b145c5ae27.jpg,train,E2 Adaptive,81050,0.1979
+not_damaged_118_jpg.rf.3e17ba84bcb3b57ebbf743b145c5ae27.jpg,train,E3 GrabCut,211001,0.5151
+not_damaged_105_jpg.rf.6b94b57d4e4cb521abbec55bb95c2a76.jpg,train,E1 Otsu,93648,0.2286
+not_damaged_105_jpg.rf.6b94b57d4e4cb521abbec55bb95c2a76.jpg,train,E2 Adaptive,75936,0.1854
+not_damaged_105_jpg.rf.6b94b57d4e4cb521abbec55bb95c2a76.jpg,train,E3 GrabCut,203934,0.4979
+not_damaged_40_jpg.rf.71ddd6e202abb9dd3dd4721b6d408cba.jpg,valid,E1 Otsu,138681,0.3386
+not_damaged_40_jpg.rf.71ddd6e202abb9dd3dd4721b6d408cba.jpg,valid,E2 Adaptive,26063,0.0636
+not_damaged_40_jpg.rf.71ddd6e202abb9dd3dd4721b6d408cba.jpg,valid,E3 GrabCut,155295,0.3791
+not_damaged_155_jpg.rf.a65395f65d93bcd6cbf6bdab6d94e551.jpg,train,E1 Otsu,297440,0.7262
+not_damaged_155_jpg.rf.a65395f65d93bcd6cbf6bdab6d94e551.jpg,train,E2 Adaptive,30452,0.0743
+not_damaged_155_jpg.rf.a65395f65d93bcd6cbf6bdab6d94e551.jpg,train,E3 GrabCut,127368,0.311
+not_damaged_146_jpg.rf.a7df655e36c3a2faab1c3f248081504d.jpg,train,E1 Otsu,238738,0.5829
+not_damaged_146_jpg.rf.a7df655e36c3a2faab1c3f248081504d.jpg,train,E2 Adaptive,35905,0.0877
+not_damaged_146_jpg.rf.a7df655e36c3a2faab1c3f248081504d.jpg,train,E3 GrabCut,137016,0.3345
+not_damaged_141_jpg.rf.67be7a06282cf025b53162b5a9df15ff.jpg,train,E1 Otsu,104852,0.256
+not_damaged_141_jpg.rf.67be7a06282cf025b53162b5a9df15ff.jpg,train,E2 Adaptive,63946,0.1561
+not_damaged_141_jpg.rf.67be7a06282cf025b53162b5a9df15ff.jpg,train,E3 GrabCut,283864,0.693
+not_damaged_124_jpg.rf.931f62b8d40a093039633b898e0e9114.jpg,train,E1 Otsu,219099,0.5349
+not_damaged_124_jpg.rf.931f62b8d40a093039633b898e0e9114.jpg,train,E2 Adaptive,32091,0.0783
+not_damaged_124_jpg.rf.931f62b8d40a093039633b898e0e9114.jpg,train,E3 GrabCut,256971,0.6274

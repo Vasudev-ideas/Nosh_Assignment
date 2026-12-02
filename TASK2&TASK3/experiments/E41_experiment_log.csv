@@ -1,0 +1,13 @@
+image,split,detected_components,foreground_ratio
+not_damaged_120_jpg.rf.dfe91ad8ce891c84e495a8d59bbe01f5.jpg,valid,4,0.1486
+not_damaged_118_jpg.rf.3e17ba84bcb3b57ebbf743b145c5ae27.jpg,train,8,0.1612
+not_damaged_105_jpg.rf.6b94b57d4e4cb521abbec55bb95c2a76.jpg,train,11,0.2636
+not_damaged_40_jpg.rf.71ddd6e202abb9dd3dd4721b6d408cba.jpg,valid,3,0.2112
+not_damaged_155_jpg.rf.a65395f65d93bcd6cbf6bdab6d94e551.jpg,train,3,0.4734
+not_damaged_146_jpg.rf.a7df655e36c3a2faab1c3f248081504d.jpg,train,4,0.0121
+not_damaged_141_jpg.rf.67be7a06282cf025b53162b5a9df15ff.jpg,train,3,0.1923
+not_damaged_124_jpg.rf.931f62b8d40a093039633b898e0e9114.jpg,train,7,0.0594
+not_damaged_117_jpg.rf.d25ded9e7408f9b89b3cfb3de581f6a6.jpg,train,8,0.4509
+not_damaged_136_jpg.rf.b91466d91f3e0005beb0e42acc9d5b83.jpg,valid,5,0.3034
+not_damaged_50_jpg.rf.b9e65c2fcdb435269f67c9d7ade8ca89.jpg,train,6,0.1623
+not_damaged_114_jpg.rf.7ccf87a5610bafd963468463b2e2907c.jpg,train,7,0.1517
